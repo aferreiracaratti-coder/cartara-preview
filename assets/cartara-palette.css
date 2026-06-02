@@ -1,0 +1,9 @@
+:root {
+  --color-burgundy: #7A1E22;
+  --color-leather: #8B5E3C;
+  --color-sand: #DCC7AE;
+  --color-ivory: #F5EFE6;
+  --color-olive: #6F7A5A;
+  --font-title: "Playfair Display", "Cormorant Garamond", serif;
+  --font-body: "Lato", "Inter", sans-serif;
+}

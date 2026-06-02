@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cartara Hecho a Mano: bolsos artesanales tejidos a mano, piezas únicas con alma boutique."
+    />
+    <title>Cartara - Hecho a Mano</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Allura&family=Lato:wght@400;700;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <button class="icon-button mobile-menu-button" type="button" aria-label="Abrir menú" data-menu-toggle>
+        <img src="assets/icons/ui_menu.png" alt="" />
+      </button>
+
+      <a class="brand" href="#inicio" aria-label="Cartara inicio">
+        <img src="assets/logos/logo_principal_transparent.png" alt="Cartara Hecho a Mano" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#colecciones">Colecciones</a>
+        <a href="#historia">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Acciones">
+        <button class="icon-button" type="button" aria-label="Buscar">
+          <img src="assets/icons/ui_search.png" alt="" />
+        </button>
+        <button class="icon-button hide-mobile" type="button" aria-label="Cuenta">
+          <img src="assets/icons/ui_user.png" alt="" />
+        </button>
+        <button class="icon-button cart-button" type="button" aria-label="Carrito">
+          <img src="assets/icons/ui_bag.png" alt="" />
+          <span>0</span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" aria-label="Menu mobile" data-mobile-nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#colecciones">Colecciones</a>
+        <a href="#historia">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero section-pad" id="inicio">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Cartara - Hecho a Mano</p>
+          <h1>
+            Hecho a mano,
+            <span>con alma</span>
+          </h1>
+          <p class="hero-text">
+            Bolsos tejidos a mano con dedicación, diseños únicos que acompañan tu historia.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#tienda">
+              Ver colección
+              <img src="assets/icons/ui_arrow_right.png" alt="" />
+            </a>
+            <a class="btn btn-outline" href="#historia">Conocé mi historia</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal blur-in">
+          <picture>
+            <source media="(max-width: 720px)" srcset="assets/products/producto_bolso_jara_photo.png" />
+            <img
+              src="assets/hero/hero_scene_bag_landscape_cleanish.png"
+              alt="Bolso artesanal tejido junto a un paisaje natural"
+            />
+          </picture>
+          <div class="hero-badge">
+            <img src="assets/logos/heart_mark_transparent.png" alt="" />
+            <span>Piezas tejidas una a una</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Beneficios -->
+      <section class="benefits" aria-label="Beneficios">
+        <article class="benefit reveal">
+          <img src="assets/icons/icon_materiales_naturales.png" alt="" />
+          <div>
+            <h2>Diseños únicos</h2>
+            <p>Cada pieza es exclusiva</p>
+          </div>
+        </article>
+        <article class="benefit reveal">
+          <img src="assets/icons/icon_hecho_a_mano_corazon.png" alt="" />
+          <div>
+            <h2>Hecho con amor</h2>
+            <p>Dedicación en cada detalle</p>
+          </div>
+        </article>
+        <article class="benefit reveal">
+          <img src="assets/icons/icon_envios_caja.png" alt="" />
+          <div>
+            <h2>Envíos</h2>
+            <p>Nacionales e internacionales</p>
+          </div>
+        </article>
+        <article class="benefit reveal">
+          <img src="assets/icons/icon_compra_segura_escudo.png" alt="" />
+          <div>
+            <h2>Compra segura</h2>
+            <p>Protegida de punta a punta</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Productos -->
+      <section class="products section-pad" id="tienda">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Tienda</p>
+          <h2>Piezas que cuentan historias</h2>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <button class="favorite" type="button" aria-label="Agregar Bolso Jara a favoritos">
+              <img src="assets/icons/ui_heart.png" alt="" />
+            </button>
+            <a href="#contacto" class="product-image">
+              <img src="assets/products/producto_bolso_jara_photo.png" alt="Bolso Jara tejido en color vino" />
+            </a>
+            <div class="product-info">
+              <h3>Bolso Jara</h3>
+              <p>$ 2.490</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <button class="favorite" type="button" aria-label="Agregar Mini Canasta a favoritos">
+              <img src="assets/icons/ui_heart.png" alt="" />
+            </button>
+            <a href="#contacto" class="product-image">
+              <img src="assets/products/producto_mini_canasta_photo.png" alt="Mini Canasta tejida en tonos claros" />
+            </a>
+            <div class="product-info">
+              <h3>Mini Canasta</h3>
+              <p>$ 1.690</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <button class="favorite" type="button" aria-label="Agregar Bolso Trenza a favoritos">
+              <img src="assets/icons/ui_heart.png" alt="" />
+            </button>
+            <a href="#contacto" class="product-image">
+              <img src="assets/products/producto_bolso_trenza_photo.png" alt="Bolso Trenza tejido en color arena" />
+            </a>
+            <div class="product-info">
+              <h3>Bolso Trenza</h3>
+              <p>$ 2.290</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <button class="favorite" type="button" aria-label="Agregar Mini Trenza a favoritos">
+              <img src="assets/icons/ui_heart.png" alt="" />
+            </button>
+            <a href="#contacto" class="product-image">
+              <img
+                src="assets/products/instagram_source_crops/ig_producto_toprow_04.png"
+                alt="Mini Trenza tejida en color dorado"
+              />
+            </a>
+            <div class="product-info">
+              <h3>Mini Trenza</h3>
+              <p>$ 1.690</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-action reveal">
+          <a class="btn btn-secondary" href="#colecciones">Ver todas las piezas</a>
+        </div>
+      </section>
+
+      <!-- Historia -->
+      <section class="story section-pad" id="historia">
+        <div class="story-media reveal">
+          <img src="assets/textures/texture_crochet_detail.png" alt="Detalle de tejido artesanal" />
+        </div>
+        <div class="story-copy reveal">
+          <p class="eyebrow">La marca</p>
+          <h2>Cada hilo, una historia.</h2>
+          <p>
+            Soy la creadora detrás de Cartara. Disfruto tejer, crear y darle vida a ideas que nacen
+            del corazón. Cada bolso es pensado para acompañarte con belleza, calidez y autenticidad.
+          </p>
+          <p class="signature">Cartara</p>
+          <a class="btn btn-outline" href="#contacto">Conocé más sobre mí</a>
+        </div>
+      </section>
+
+      <!-- Colecciones -->
+      <section class="collections section-pad" id="colecciones">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Colecciones</p>
+          <h2>Tejidos para cada momento</h2>
+        </div>
+
+        <div class="collection-grid">
+          <a class="collection-card reveal" href="#tienda">
+            <img src="assets/products/instagram_source_crops/ig_producto_toprow_03.png" alt="Bolsos Cartara" />
+            <span>Bolsos</span>
+          </a>
+          <a class="collection-card reveal" href="#tienda">
+            <img src="assets/products/instagram_source_crops/ig_producto_toprow_06.png" alt="Minis Cartara" />
+            <span>Minis</span>
+          </a>
+          <a class="collection-card reveal" href="#tienda">
+            <img src="assets/products/instagram_source_crops/ig_producto_bottomrow_visible_03.png" alt="Canastas Cartara" />
+            <span>Canastas</span>
+          </a>
+          <a class="collection-card reveal" href="#tienda">
+            <img src="assets/textures/texture_laguna_atardecer.png" alt="Ediciones especiales Cartara" />
+            <span>Ediciones especiales</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Instagram -->
+      <section class="instagram section-pad">
+        <div class="insta-copy reveal">
+          <p class="eyebrow">Comunidad</p>
+          <h2>Seguinos en Instagram</h2>
+          <p>Descubrí nuevos modelos, colores y piezas únicas.</p>
+          <a class="instagram-link" href="https://www.instagram.com/cartara.hm/" target="_blank" rel="noreferrer">
+            @cartara.hm
+          </a>
+        </div>
+        <div class="insta-grid" aria-label="Feed de Instagram">
+          <img class="reveal" src="assets/products/instagram_source_crops/ig_producto_bottomrow_visible_01.png" alt="Bolso tejido Cartara" />
+          <img class="reveal" src="assets/products/instagram_source_crops/ig_producto_bottomrow_visible_02.png" alt="Cartera tejida roja" />
+          <img class="reveal" src="assets/products/instagram_source_crops/ig_producto_bottomrow_visible_03.png" alt="Canasta artesanal" />
+          <img class="reveal" src="assets/products/instagram_source_crops/ig_producto_bottomrow_visible_04.png" alt="Pieza en proceso" />
+          <img class="reveal" src="assets/products/instagram_source_crops/ig_producto_bottomrow_visible_05.png" alt="Bolso tejido oscuro" />
+          <img class="reveal" src="assets/products/instagram_source_crops/ig_producto_bottomrow_visible_06.png" alt="Bolso de verano" />
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq section-pad" id="faq">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              ¿Los bolsos son hechos a mano?
+              <span></span>
+            </button>
+            <p>Sí. Cada pieza se teje manualmente, con tiempos y detalles propios del trabajo artesanal.</p>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              ¿Hacen envíos a todo Uruguay?
+              <span></span>
+            </button>
+            <p>Sí, coordinamos envíos a todo Uruguay y también consultas por envíos internacionales.</p>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              ¿Puedo pedir un diseño personalizado?
+              <span></span>
+            </button>
+            <p>Podemos conversar color, medida y estilo segun disponibilidad de materiales y agenda.</p>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              ¿Cuánto demora la preparación de un pedido?
+              <span></span>
+            </button>
+            <p>Depende del modelo. Las piezas listas pueden enviarse antes; los pedidos personalizados se coordinan.</p>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">
+              ¿Cómo se cuidan los bolsos?
+              <span></span>
+            </button>
+            <p>Evitá lavados agresivos. Guardalos secos, lejos del sol directo, y limpialos con paño suave.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section class="final-cta section-pad" id="contacto">
+        <div class="final-panel reveal">
+          <img src="assets/logos/logo_variation_round_light.png" alt="Cartara Hecho a Mano" />
+          <h2>¿Querés una pieza única?</h2>
+          <p>Escribinos y te ayudamos a elegir el bolso ideal para vos o para regalar.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="https://wa.me/598573114644617" target="_blank" rel="noreferrer">
+              <img src="assets/icons/ui_whatsapp.png" alt="" />
+              Escribir por WhatsApp
+            </a>
+            <a class="btn btn-outline light" href="https://www.instagram.com/cartara.hm/" target="_blank" rel="noreferrer">
+              Ver Instagram
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="assets/logos/logo_wordmark_transparent.png" alt="Cartara Hecho a Mano" />
+        <p>Bolsos tejidos a mano, creados con paciencia, textura y alma natural.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#tienda">Tienda</a>
+        <a href="#colecciones">Colecciones</a>
+        <a href="#historia">Sobre mí</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="https://wa.me/598573114644617" target="_blank" rel="noreferrer">+598 573 114 644617</a>
+        <a href="https://www.instagram.com/cartara.hm/" target="_blank" rel="noreferrer">@cartara.hm</a>
+      </div>
+      <p class="copyright">© 2026 Cartara Hecho a Mano. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
